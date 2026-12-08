@@ -44,7 +44,7 @@ export const portfolioData = {
   shortName: 'Sravan Kumar',
   tagline: 'B.Tech AI & Machine Learning Undergraduate · Java Full Stack & IoT Developer',
   summary:
-    'Undergraduate specializing in Artificial Intelligence and Machine Learning at Vishnu Institute of Technology (CGPA 8.72/10). Experienced in building full-stack web portals, real-time IoT monitoring systems with ESP-32, and cross-platform mobile interfaces, backed by 1st-place hackathon problem solving and departmental event leadership.',
+    'Artificial Intelligence and Machine Learning undergraduate at Vishnu Institute of Technology with a CGPA of 8.72/10 and practical experience across IoT-based monitoring, web application development, and real-time data solutions. Completed a 10-week Java Full Stack training programme with exposure to Java backend development, HTML/CSS, and RESTful APIs. Built academic projects using ESP32, Node.js, Firebase, MongoDB, and Flutter, and demonstrated teamwork and problem-solving through a first-place inter-branch hackathon win. Interested in applying programming, data analysis, and AI/ML foundations to develop reliable, user-focused software and intelligent systems.',
   location: 'Bhimavaram & Vijayawada, Andhra Pradesh',
   email: 'medasravankumar85@gmail.com',
   phone: '+91-7396038489',
@@ -127,9 +127,9 @@ export const portfolioData = {
       linkLabel: 'Certificate',
       linkUrl: '',
       highlights: [
-        'Designed and implemented an IoT-based real-time crop monitoring system using ESP-32 microcontroller with DS18B20 temperature sensor and MAX9814 sound/cry detection module.',
-        'Built a web dashboard for live visualization of temperature trends and audio anomaly alerts, enabling remote agricultural monitoring.',
-        'Integrated an alarm system that triggers automated notifications upon detecting abnormal temperature thresholds or sound patterns.',
+        'As a team member, contributed to designing and implementing an IoT-based real-time crop monitoring system using ESP-32 microcontroller with DS18B20 temperature sensor and MAX9814 modules.',
+        'Built an AI-powered smart agriculture platform combining soil monitoring, live dashboards and alerts with crop-disease detection, severity assessment and remedy recommendations.',
+        'Added a Gemini-powered AgriBot for farming queries and interactive web visualizations using JavaScript, Node.js, Express.js, FastAPI and Firebase Realtime Database.',
       ],
     },
     {
